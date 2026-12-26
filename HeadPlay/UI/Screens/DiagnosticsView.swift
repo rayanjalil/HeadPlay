@@ -115,6 +115,7 @@ struct DiagnosticsView: View {
         HeadPlay diagnostics
         iOS \(UIDevice.current.systemVersion)
         Sensor: \(e.status)\(e.isSimulated ? " (SIMULATED)" : ""), \(Int(e.samplesPerSecond)) Hz
+        Sensor detail: \(e.sensorDetails)
         Audio: \(model.route.output?.name ?? "none")
         Spotify: \(model.spotify.statusLabel)
         Background: \(background)
@@ -135,6 +136,8 @@ private struct SensorSection: View {
             LiveReadings()
             LabeledContent("Readings per second", value: e.samplesPerSecond.formatted(.number.precision(.fractionLength(0))))
             LabeledContent("Vibration", value: "\(e.vibration.formatted(.number.precision(.fractionLength(1))))°/s")
+            LabeledContent("Audio output", value: model.route.output?.name ?? "None")
+            Note("Sensor: \(e.sensorDetails)")
             LabeledContent("Bad readings dropped", value: "\(e.droppedSamples)")
         } header: {
             if e.isSimulated { SimulationNotice() } else { Text("Sensor") }

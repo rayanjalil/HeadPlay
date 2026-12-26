@@ -130,7 +130,7 @@ private struct SignalHeader: View {
         case .streaming: return model.settings.nod.isEnabled ? "Nod to \(verb)" : "Watching your head"
         case .searching: return "Looking for your headphones"
         case .noHeadphones: return "Put your headphones in"
-        case .unsupportedHeadphones: return "These headphones can’t sense nods"
+        case .unsupportedHeadphones: return "No head movement yet"
         case .interrupted: return "Lost your head movement"
         case .permissionNeeded, .permissionDenied: return "Motion access needed"
         case .unavailable: return "Not available on this iPhone"

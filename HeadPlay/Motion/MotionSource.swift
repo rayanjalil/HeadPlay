@@ -12,6 +12,8 @@ protocol MotionSource: AnyObject {
     /// True between the system's connect and disconnect events for motion-capable headphones.
     var isDeviceConnected: Bool { get }
     var onEvent: ((MotionSourceEvent) -> Void)? { get set }
+    /// Raw state for the diagnostics report.
+    var details: String { get }
     func start()
     func stop()
 }
@@ -47,9 +49,15 @@ final class HeadphoneMotionSource: NSObject, MotionSource {
         }
     }
 
+    var details: String {
+        "available \(manager.isDeviceMotionAvailable), active \(manager.isDeviceMotionActive), "
+            + "permission \(CMHeadphoneMotionManager.authorizationStatus().rawValue), device seen \(isDeviceConnected)"
+    }
+
     /// The first call prompts for Motion & Fitness access.
     func start() {
         guard isAvailable, !manager.isDeviceMotionActive else { return }
+        if !manager.isConnectionStatusActive { manager.startConnectionStatusUpdates() }
         // About 25 readings a second, each needing microseconds of work, so the main queue
         // is simpler than hopping between actors and just as timely.
         manager.startDeviceMotionUpdates(to: .main) { [weak self] motion, error in

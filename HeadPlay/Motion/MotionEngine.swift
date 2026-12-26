@@ -22,6 +22,9 @@ final class MotionEngine {
     }
 
     nonisolated static let traceSeconds: TimeInterval = 6
+    /// Core Motion can go silent if it is started again right after being stopped.
+    private static let restartPause: Duration = .seconds(1)
+    private static let retryInterval: TimeInterval = 12
 
     private(set) var status = SensorStatus.idle
     private(set) var trace: [TracePoint] = []
@@ -38,6 +41,7 @@ final class MotionEngine {
 
     var isSimulated: Bool { source.isSimulated }
     var isListening: Bool { !demands.isEmpty }
+    var sensorDetails: String { source.details }
 
     @ObservationIgnored var onGesture: ((HeadGesture) -> Void)?
     @ObservationIgnored var onSample: (() -> Void)?
@@ -52,6 +56,8 @@ final class MotionEngine {
     @ObservationIgnored private var listeningSince: Date?
     @ObservationIgnored private var lastSampleAt: Date?
     @ObservationIgnored private var startedWithPermission = false
+    @ObservationIgnored private var lastStart = Date.distantPast
+    @ObservationIgnored private var pendingStart: Task<Void, Never>?
     @ObservationIgnored private var rateWindow: (start: Date, count: Int)?
     @ObservationIgnored private var statusTimer: Timer?
     private var demands: Set<Demand> = []
@@ -81,8 +87,27 @@ final class MotionEngine {
     /// Restarts the evaluation of new headphones, or retries after a stall.
     func restart() {
         guard isListening else { return }
+        listeningSince = Date()
+        lastSampleAt = nil
+        cycleSource()
+        refreshStatus()
+    }
+
+    private func cycleSource() {
         source.stop()
-        startListening()
+        lastStart = Date()
+        pendingStart?.cancel()
+        pendingStart = Task { [weak self] in
+            try? await Task.sleep(for: Self.restartPause)
+            guard !Task.isCancelled, let self, isListening else { return }
+            startSource()
+        }
+    }
+
+    private func startSource() {
+        startedWithPermission = source.permission == .granted
+        lastStart = Date()
+        source.start()
     }
 
     func beginCalibration() {
@@ -109,8 +134,7 @@ final class MotionEngine {
     private func startListening() {
         listeningSince = Date()
         lastSampleAt = nil
-        startedWithPermission = source.permission == .granted
-        source.start()
+        startSource()
         statusTimer?.invalidate()
         statusTimer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in
             MainActor.assumeIsolated { self?.tick() }
@@ -122,13 +146,21 @@ final class MotionEngine {
         // Listening began behind the permission prompt. Begin again now that it is answered, so
         // headphones get their full time to respond before being called unsupported.
         if source.permission == .granted, !startedWithPermission {
+            startedWithPermission = true
             restart()
             return
         }
         refreshStatus()
+        // Headphones that should report motion sometimes need another attempt.
+        if status == .unsupportedHeadphones || status == .interrupted, publishesReadings,
+           Date().timeIntervalSince(lastStart) > Self.retryInterval {
+            onLog?("No readings, trying the sensor again (\(source.details))", false)
+            cycleSource()
+        }
     }
 
     private func stopListening() {
+        pendingStart?.cancel()
         source.stop()
         statusTimer?.invalidate()
         statusTimer = nil
@@ -169,7 +201,6 @@ final class MotionEngine {
         case .sample(let sample): ingest(sample)
         case .connected:
             onLog?("Motion-capable headphones connected", false)
-            if isListening { source.start() }
             route.refresh()
             refreshStatus()
         case .disconnected:

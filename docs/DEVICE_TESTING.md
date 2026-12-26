@@ -11,7 +11,7 @@ does not suspend the app, and background tests pass when they should not.
 - [ ] Diagnostics shows a steady rate, usually about 25 readings a second.
 - [ ] Looking down makes the trace dip. If it rises, calibrate; HeadPlay learns the direction.
 - [ ] Headphones out: Interrupted or No headphones. Back in: Receiving again by itself.
-- [ ] Headphones without motion support: Not supported after 8 seconds.
+- [ ] Headphones without motion support: No readings after 8 seconds.
 
 ## Gestures
 

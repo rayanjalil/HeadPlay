@@ -9,7 +9,7 @@ extension SensorStatus {
         case .idle: "Off"
         case .noHeadphones: "No headphones"
         case .searching: "Checking"
-        case .unsupportedHeadphones: "Not supported"
+        case .unsupportedHeadphones: "No readings"
         case .streaming: "Receiving"
         case .interrupted: "Interrupted"
         }
@@ -32,7 +32,7 @@ extension SensorStatus {
         case .idle: "Turn on gestures to start reading head movement."
         case .noHeadphones: "Put in your headphones and connect them in Settings, under Bluetooth."
         case .searching: "Waiting for the first head movement reading."
-        case .unsupportedHeadphones: "These headphones play music but do not report head movement, so gestures cannot work with them. AirPods Pro, AirPods Max, AirPods 3 or later and some Beats models do. If yours should, make sure both are in your ears."
+        case .unsupportedHeadphones: "Your headphones are connected but are not sending head movement. Most Bluetooth headphones cannot. If yours are AirPods Pro, AirPods Max, AirPods 3 or later, put both in your ears and disconnect them from other devices. HeadPlay keeps trying."
         case .streaming: "Head movement is coming through."
         case .interrupted: "Head movement stopped arriving. Check that your headphones are in your ears."
         }

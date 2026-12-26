@@ -52,7 +52,6 @@ final class AppModel {
         spotify = SpotifyController(configuration: configuration)
         ride = RideController(defaults: defaults)
         wire()
-        if isOn { engine.setDemand(.gestures, true) }
     }
 
     static func live() -> AppModel {
@@ -132,6 +131,8 @@ final class AppModel {
     func becameActive() async {
         engine.publishesReadings = true
         route.refresh()
+        // Not in init: the sensor is only started once the app is on screen.
+        engine.setDemand(.gestures, isOn)
         engine.refreshStatus()
         if let report = background.enterForeground(at: Date()) {
             lastBackgroundReport = report

@@ -10,6 +10,7 @@ import HeadPlaySimulation
 final class SimulatedMotionSource: MotionSource {
     let isSimulated = true
     let isAvailable = true
+    let details = "simulated"
     let permission = SensorStatusEvaluator.Permission.granted
     private(set) var isDeviceConnected = false
     var onEvent: ((MotionSourceEvent) -> Void)?
