@@ -6,7 +6,9 @@ final class HeadPlayUITests: XCTestCase {
     private func launch(onboarded: Bool) -> XCUIApplication {
         continueAfterFailure = false
         let app = XCUIApplication()
-        app.launchArguments = ["-simulateMotion", "YES", "-hasOnboarded", onboarded ? "YES" : "NO", "-isOn", "YES"]
+        // Gestures are off until onboarding ends, so the two settings go together.
+        let state = onboarded ? "YES" : "NO"
+        app.launchArguments = ["-simulateMotion", "YES", "-hasOnboarded", state, "-isOn", state]
         app.launch()
         return app
     }
