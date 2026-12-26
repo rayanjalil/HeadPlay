@@ -51,6 +51,7 @@ final class MotionEngine {
     @ObservationIgnored private var recognizer: GestureRecognizer
     @ObservationIgnored private var listeningSince: Date?
     @ObservationIgnored private var lastSampleAt: Date?
+    @ObservationIgnored private var startedWithPermission = false
     @ObservationIgnored private var rateWindow: (start: Date, count: Int)?
     @ObservationIgnored private var statusTimer: Timer?
     private var demands: Set<Demand> = []
@@ -108,6 +109,7 @@ final class MotionEngine {
     private func startListening() {
         listeningSince = Date()
         lastSampleAt = nil
+        startedWithPermission = source.permission == .granted
         source.start()
         statusTimer?.invalidate()
         statusTimer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in
@@ -117,9 +119,12 @@ final class MotionEngine {
     }
 
     private func tick() {
-        // Permission can be granted after the first start(), which then needs repeating.
-        // Starting an active source does nothing.
-        if source.permission == .granted, lastSampleAt == nil { source.start() }
+        // Listening began behind the permission prompt. Begin again now that it is answered, so
+        // headphones get their full time to respond before being called unsupported.
+        if source.permission == .granted, !startedWithPermission {
+            restart()
+            return
+        }
         refreshStatus()
     }
 
