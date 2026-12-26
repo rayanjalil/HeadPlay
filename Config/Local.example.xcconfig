@@ -1,0 +1,12 @@
+// Copy this file to Config/Local.xcconfig and fill it in. The copy is ignored by Git.
+
+// Any reverse-domain name that is unique to you. It must match the bundle ID
+// registered in the Spotify dashboard.
+HEADPLAY_BUNDLE_ID = com.yourname.headplay
+
+// Ten characters, from Xcode > Settings > Accounts. Or pick a team in Signing & Capabilities.
+DEVELOPMENT_TEAM =
+
+// 32 hexadecimal characters from developer.spotify.com/dashboard.
+// This is the client ID. Never put a client secret here; HeadPlay does not use one.
+SPOTIFY_CLIENT_ID =

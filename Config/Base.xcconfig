@@ -1,0 +1,8 @@
+// Shared build settings. Personal values go in Local.xcconfig, which Git ignores.
+HEADPLAY_BUNDLE_ID = com.example.headplay
+DEVELOPMENT_TEAM =
+SPOTIFY_CLIENT_ID =
+
+#include? "Local.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(HEADPLAY_BUNDLE_ID)

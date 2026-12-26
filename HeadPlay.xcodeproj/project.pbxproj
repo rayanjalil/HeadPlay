@@ -1,0 +1,661 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1FCAD48B7F8F3BCB19A444C8 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6147CEEBA683920F445424C1 /* Theme.swift */; };
+		2231F62BB717FABC6B566965 /* CalibrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B6BB1410868733F8E8CB1C5 /* CalibrationView.swift */; };
+		27998F26F3A9C59DB37A580B /* DeviceSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A3374DE427B4D9CA946A666 /* DeviceSetupView.swift */; };
+		4B0BD292F16AC98C0A52B728 /* GestureSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54C03FB96B3713F430F2065B /* GestureSettingsView.swift */; };
+		65FF71109AA999F41670FC01 /* HeadPlayCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4E0B9F12AE9066B329EF1A60 /* HeadPlayCore */; };
+		72549237A236D5C2384EE4F4 /* RideHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B88CEEA04FAC916556ABF62F /* RideHistoryView.swift */; };
+		7296655776D8758035E4BC62 /* DiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 739E2D4B82B6BA43A85C1171 /* DiagnosticsView.swift */; };
+		7B056C92AB3166B4774008D7 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76BA21C4E62A1A2D59D0DF87 /* RootView.swift */; };
+		7F88E507D37CFEB11DA3E7B8 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B305821F120FE5A14085CD54 /* OnboardingView.swift */; };
+		8A977A65E6687191CF4425C6 /* AudioRouteMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2871B268FE86BFE249F3B1AB /* AudioRouteMonitor.swift */; };
+		91FB994C4780640CD895D81F /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4948BD4B457604BA41D65DC8 /* AppModel.swift */; };
+		94EBF4F1FEB72A5AF966118F /* MotionSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = E40FF55B603C49FCABB3ED18 /* MotionSource.swift */; };
+		A87A0D5C093378B6B3E00BA6 /* GestureFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 984C213AF9614AE9C97047F2 /* GestureFigure.swift */; };
+		AA09375B430965150F206A23 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA49A73E62E88F9101134A6E /* PrivacyInfo.xcprivacy */; };
+		ADDA7EECD2497D8938F841A0 /* StatusText.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B58B1C77CD1DB4890FF33C /* StatusText.swift */; };
+		B01CDA59E980F40BAAF3BE3E /* SpotifySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 336CA348771B730B6D51D2AC /* SpotifySettingsView.swift */; };
+		B1D7A877A9B2DE907229B5DE /* SpotifyiOS in Frameworks */ = {isa = PBXBuildFile; productRef = 11E5CA297F250A0D77BEF7FC /* SpotifyiOS */; };
+		B37F7D337FD2E9589D18222B /* HeadPlaySimulation in Frameworks */ = {isa = PBXBuildFile; productRef = 2E42DAB1799046F55DB90D3B /* HeadPlaySimulation */; };
+		C1280343107424FC14584D21 /* AppRemoteTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D9542D6322AEBFA7C97419 /* AppRemoteTransport.swift */; };
+		D76F8990EA5E22437E688E35 /* SpotifyController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0610EA203805545140830F3C /* SpotifyController.swift */; };
+		D7C7FB07DE3E288F470FCC5C /* MotionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E1DB780F4BDCEB5281E2465 /* MotionEngine.swift */; };
+		D7E4B9E17F8BA1C700CA4DFE /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B734FE0E1262C75262BA99AE /* HomeView.swift */; };
+		DD5530F1023C21FABC263544 /* SimulatedMotionSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = B86B40F6DDF06C9227CBD238 /* SimulatedMotionSource.swift */; };
+		E941086582A9C575BE08E8A1 /* RideController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CAA1DF2E1469C2C64260FD4 /* RideController.swift */; };
+		ECD1149140D5EDA6B1AE6A9D /* KeychainTokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94EA5E8C123B3534D14F2AA6 /* KeychainTokenStore.swift */; };
+		F6930AF6E5AA39CF7333F765 /* HeadPlayUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6389464698FCFB0090588CB2 /* HeadPlayUITests.swift */; };
+		FA8B21ECB19EE6B448434EB2 /* HeadTrace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B507738B9E70EB6F12BEB0 /* HeadTrace.swift */; };
+		FB4FFA9967EC0A5F84DAD666 /* HeadPlayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F67562A1DE97A21A733C483 /* HeadPlayApp.swift */; };
+		FD50912A28B205030A7B8AC2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB159DB5FEA73E7182077A87 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		32E022F0E5680B20197D6D53 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2E41051761BA5606E5755C22 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 39A2A43780A208CA4D29746A;
+			remoteInfo = HeadPlay;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0610EA203805545140830F3C /* SpotifyController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyController.swift; sourceTree = "<group>"; };
+		08355C0F72B6E84BE5ADEED6 /* HeadPlayUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HeadPlayUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0C28161D05B557D1D8DA4544 /* HeadPlay.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HeadPlay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		27B507738B9E70EB6F12BEB0 /* HeadTrace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadTrace.swift; sourceTree = "<group>"; };
+		2871B268FE86BFE249F3B1AB /* AudioRouteMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRouteMonitor.swift; sourceTree = "<group>"; };
+		2B6BB1410868733F8E8CB1C5 /* CalibrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationView.swift; sourceTree = "<group>"; };
+		336CA348771B730B6D51D2AC /* SpotifySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifySettingsView.swift; sourceTree = "<group>"; };
+		3E1DB780F4BDCEB5281E2465 /* MotionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionEngine.swift; sourceTree = "<group>"; };
+		47D9542D6322AEBFA7C97419 /* AppRemoteTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRemoteTransport.swift; sourceTree = "<group>"; };
+		49045693539FF25EDE277476 /* HeadPlayCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = HeadPlayCore; path = Packages/HeadPlayCore; sourceTree = SOURCE_ROOT; };
+		4948BD4B457604BA41D65DC8 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		4A3374DE427B4D9CA946A666 /* DeviceSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSetupView.swift; sourceTree = "<group>"; };
+		54C03FB96B3713F430F2065B /* GestureSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureSettingsView.swift; sourceTree = "<group>"; };
+		5CAA1DF2E1469C2C64260FD4 /* RideController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideController.swift; sourceTree = "<group>"; };
+		6147CEEBA683920F445424C1 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		6389464698FCFB0090588CB2 /* HeadPlayUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadPlayUITests.swift; sourceTree = "<group>"; };
+		739E2D4B82B6BA43A85C1171 /* DiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsView.swift; sourceTree = "<group>"; };
+		76BA21C4E62A1A2D59D0DF87 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		7F67562A1DE97A21A733C483 /* HeadPlayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadPlayApp.swift; sourceTree = "<group>"; };
+		94EA5E8C123B3534D14F2AA6 /* KeychainTokenStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainTokenStore.swift; sourceTree = "<group>"; };
+		984C213AF9614AE9C97047F2 /* GestureFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureFigure.swift; sourceTree = "<group>"; };
+		AA49A73E62E88F9101134A6E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		AB159DB5FEA73E7182077A87 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B305821F120FE5A14085CD54 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		B734FE0E1262C75262BA99AE /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B86B40F6DDF06C9227CBD238 /* SimulatedMotionSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatedMotionSource.swift; sourceTree = "<group>"; };
+		B88CEEA04FAC916556ABF62F /* RideHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideHistoryView.swift; sourceTree = "<group>"; };
+		C65549C5AB5AA5D9BADE7D29 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E40FF55B603C49FCABB3ED18 /* MotionSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionSource.swift; sourceTree = "<group>"; };
+		F0B58B1C77CD1DB4890FF33C /* StatusText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusText.swift; sourceTree = "<group>"; };
+		F115CB089AAC4CBD33C04737 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F70ECB1A141C5FF313A14B13 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65FF71109AA999F41670FC01 /* HeadPlayCore in Frameworks */,
+				B37F7D337FD2E9589D18222B /* HeadPlaySimulation in Frameworks */,
+				B1D7A877A9B2DE907229B5DE /* SpotifyiOS in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0703FF6EF79F060AAF0CAF3D /* Spotify */ = {
+			isa = PBXGroup;
+			children = (
+				47D9542D6322AEBFA7C97419 /* AppRemoteTransport.swift */,
+				94EA5E8C123B3534D14F2AA6 /* KeychainTokenStore.swift */,
+				0610EA203805545140830F3C /* SpotifyController.swift */,
+			);
+			path = Spotify;
+			sourceTree = "<group>";
+		};
+		0D2DF4666F781DB5F1CDF499 = {
+			isa = PBXGroup;
+			children = (
+				4325E75DA17A962F770750C5 /* Config */,
+				0F793D91AA6C8B5C4D70F974 /* HeadPlay */,
+				F974E809479247B6D813A578 /* HeadPlayUITests */,
+				8C523E9A944F53DEAD2C16C5 /* Packages */,
+				65898DDB8E30CC5FF9B43AD1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0F793D91AA6C8B5C4D70F974 /* HeadPlay */ = {
+			isa = PBXGroup;
+			children = (
+				F1EEAE854AF33A3DA44969D3 /* App */,
+				94A50E0049B6F630C0818174 /* Motion */,
+				3B95F5CAF742C222393F3282 /* Resources */,
+				336FF493D54574458859CA5D /* Ride */,
+				0703FF6EF79F060AAF0CAF3D /* Spotify */,
+				E64E006108B6D08490D4A00C /* UI */,
+			);
+			path = HeadPlay;
+			sourceTree = "<group>";
+		};
+		336FF493D54574458859CA5D /* Ride */ = {
+			isa = PBXGroup;
+			children = (
+				5CAA1DF2E1469C2C64260FD4 /* RideController.swift */,
+			);
+			path = Ride;
+			sourceTree = "<group>";
+		};
+		3B95F5CAF742C222393F3282 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AB159DB5FEA73E7182077A87 /* Assets.xcassets */,
+				C65549C5AB5AA5D9BADE7D29 /* Info.plist */,
+				AA49A73E62E88F9101134A6E /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4325E75DA17A962F770750C5 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				F115CB089AAC4CBD33C04737 /* Base.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		65898DDB8E30CC5FF9B43AD1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0C28161D05B557D1D8DA4544 /* HeadPlay.app */,
+				08355C0F72B6E84BE5ADEED6 /* HeadPlayUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8C523E9A944F53DEAD2C16C5 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				49045693539FF25EDE277476 /* HeadPlayCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		94A50E0049B6F630C0818174 /* Motion */ = {
+			isa = PBXGroup;
+			children = (
+				2871B268FE86BFE249F3B1AB /* AudioRouteMonitor.swift */,
+				3E1DB780F4BDCEB5281E2465 /* MotionEngine.swift */,
+				E40FF55B603C49FCABB3ED18 /* MotionSource.swift */,
+				B86B40F6DDF06C9227CBD238 /* SimulatedMotionSource.swift */,
+			);
+			path = Motion;
+			sourceTree = "<group>";
+		};
+		96130B6F812281843B7597C9 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				2B6BB1410868733F8E8CB1C5 /* CalibrationView.swift */,
+				4A3374DE427B4D9CA946A666 /* DeviceSetupView.swift */,
+				739E2D4B82B6BA43A85C1171 /* DiagnosticsView.swift */,
+				54C03FB96B3713F430F2065B /* GestureSettingsView.swift */,
+				B734FE0E1262C75262BA99AE /* HomeView.swift */,
+				B88CEEA04FAC916556ABF62F /* RideHistoryView.swift */,
+				336CA348771B730B6D51D2AC /* SpotifySettingsView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		A85D18BE0F7AB28E30CED9BD /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				B305821F120FE5A14085CD54 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		ADF709EA4EEABC3C7D5A2A7F /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				984C213AF9614AE9C97047F2 /* GestureFigure.swift */,
+				27B507738B9E70EB6F12BEB0 /* HeadTrace.swift */,
+				F0B58B1C77CD1DB4890FF33C /* StatusText.swift */,
+				6147CEEBA683920F445424C1 /* Theme.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		E64E006108B6D08490D4A00C /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				76BA21C4E62A1A2D59D0DF87 /* RootView.swift */,
+				ADF709EA4EEABC3C7D5A2A7F /* Components */,
+				A85D18BE0F7AB28E30CED9BD /* Onboarding */,
+				96130B6F812281843B7597C9 /* Screens */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		F1EEAE854AF33A3DA44969D3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4948BD4B457604BA41D65DC8 /* AppModel.swift */,
+				7F67562A1DE97A21A733C483 /* HeadPlayApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F974E809479247B6D813A578 /* HeadPlayUITests */ = {
+			isa = PBXGroup;
+			children = (
+				6389464698FCFB0090588CB2 /* HeadPlayUITests.swift */,
+			);
+			path = HeadPlayUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		199BEFC49D81B0EC6F5E79A1 /* HeadPlayUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D310E02EEF2C9521E90FF7FD /* Build configuration list for PBXNativeTarget "HeadPlayUITests" */;
+			buildPhases = (
+				BEA8B7BA88F4B2958E23E11F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7C1CCC40CF9D2AC8C5FAF65E /* PBXTargetDependency */,
+			);
+			name = HeadPlayUITests;
+			packageProductDependencies = (
+			);
+			productName = HeadPlayUITests;
+			productReference = 08355C0F72B6E84BE5ADEED6 /* HeadPlayUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		39A2A43780A208CA4D29746A /* HeadPlay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 28352846E39EE566CE48DEA7 /* Build configuration list for PBXNativeTarget "HeadPlay" */;
+			buildPhases = (
+				4449D6E7F014B34546E96304 /* Sources */,
+				855E1F410C3C78BECB722186 /* Resources */,
+				F70ECB1A141C5FF313A14B13 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HeadPlay;
+			packageProductDependencies = (
+				4E0B9F12AE9066B329EF1A60 /* HeadPlayCore */,
+				2E42DAB1799046F55DB90D3B /* HeadPlaySimulation */,
+				11E5CA297F250A0D77BEF7FC /* SpotifyiOS */,
+			);
+			productName = HeadPlay;
+			productReference = 0C28161D05B557D1D8DA4544 /* HeadPlay.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2E41051761BA5606E5755C22 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					199BEFC49D81B0EC6F5E79A1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = 39A2A43780A208CA4D29746A;
+					};
+					39A2A43780A208CA4D29746A = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D91196F3A89D1383B59D89E4 /* Build configuration list for PBXProject "HeadPlay" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0D2DF4666F781DB5F1CDF499;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AD4D83BEA7E42A50721B319A /* XCRemoteSwiftPackageReference "ios-sdk" */,
+				7CF29202E731708C53D2CAA4 /* XCLocalSwiftPackageReference "Packages/HeadPlayCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 65898DDB8E30CC5FF9B43AD1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				39A2A43780A208CA4D29746A /* HeadPlay */,
+				199BEFC49D81B0EC6F5E79A1 /* HeadPlayUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		855E1F410C3C78BECB722186 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD50912A28B205030A7B8AC2 /* Assets.xcassets in Resources */,
+				AA09375B430965150F206A23 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4449D6E7F014B34546E96304 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				91FB994C4780640CD895D81F /* AppModel.swift in Sources */,
+				C1280343107424FC14584D21 /* AppRemoteTransport.swift in Sources */,
+				8A977A65E6687191CF4425C6 /* AudioRouteMonitor.swift in Sources */,
+				2231F62BB717FABC6B566965 /* CalibrationView.swift in Sources */,
+				27998F26F3A9C59DB37A580B /* DeviceSetupView.swift in Sources */,
+				7296655776D8758035E4BC62 /* DiagnosticsView.swift in Sources */,
+				A87A0D5C093378B6B3E00BA6 /* GestureFigure.swift in Sources */,
+				4B0BD292F16AC98C0A52B728 /* GestureSettingsView.swift in Sources */,
+				FB4FFA9967EC0A5F84DAD666 /* HeadPlayApp.swift in Sources */,
+				FA8B21ECB19EE6B448434EB2 /* HeadTrace.swift in Sources */,
+				D7E4B9E17F8BA1C700CA4DFE /* HomeView.swift in Sources */,
+				ECD1149140D5EDA6B1AE6A9D /* KeychainTokenStore.swift in Sources */,
+				D7C7FB07DE3E288F470FCC5C /* MotionEngine.swift in Sources */,
+				94EBF4F1FEB72A5AF966118F /* MotionSource.swift in Sources */,
+				7F88E507D37CFEB11DA3E7B8 /* OnboardingView.swift in Sources */,
+				E941086582A9C575BE08E8A1 /* RideController.swift in Sources */,
+				72549237A236D5C2384EE4F4 /* RideHistoryView.swift in Sources */,
+				7B056C92AB3166B4774008D7 /* RootView.swift in Sources */,
+				DD5530F1023C21FABC263544 /* SimulatedMotionSource.swift in Sources */,
+				D76F8990EA5E22437E688E35 /* SpotifyController.swift in Sources */,
+				B01CDA59E980F40BAAF3BE3E /* SpotifySettingsView.swift in Sources */,
+				ADDA7EECD2497D8938F841A0 /* StatusText.swift in Sources */,
+				1FCAD48B7F8F3BCB19A444C8 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEA8B7BA88F4B2958E23E11F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6930AF6E5AA39CF7333F765 /* HeadPlayUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7C1CCC40CF9D2AC8C5FAF65E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 39A2A43780A208CA4D29746A /* HeadPlay */;
+			targetProxy = 32E022F0E5680B20197D6D53 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0358ECB7602430AAFEB991FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HeadPlay/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "$(inherited) -ObjC";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		36B740A41C60794E2C6DB0DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HEADPLAY_BUNDLE_ID).uitests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HeadPlay;
+			};
+			name = Debug;
+		};
+		431F25A4D0E0D58793192CAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HEADPLAY_BUNDLE_ID).uitests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HeadPlay;
+			};
+			name = Release;
+		};
+		65506C9B480176B972D83E32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F115CB089AAC4CBD33C04737 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		8ACE4289AB37CFE7954EAF81 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F115CB089AAC4CBD33C04737 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		E6B1D3E3C8FB51DE695FF985 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HeadPlay/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "$(inherited) -ObjC";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		28352846E39EE566CE48DEA7 /* Build configuration list for PBXNativeTarget "HeadPlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E6B1D3E3C8FB51DE695FF985 /* Debug */,
+				0358ECB7602430AAFEB991FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D310E02EEF2C9521E90FF7FD /* Build configuration list for PBXNativeTarget "HeadPlayUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				36B740A41C60794E2C6DB0DE /* Debug */,
+				431F25A4D0E0D58793192CAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D91196F3A89D1383B59D89E4 /* Build configuration list for PBXProject "HeadPlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65506C9B480176B972D83E32 /* Debug */,
+				8ACE4289AB37CFE7954EAF81 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		7CF29202E731708C53D2CAA4 /* XCLocalSwiftPackageReference "Packages/HeadPlayCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/HeadPlayCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AD4D83BEA7E42A50721B319A /* XCRemoteSwiftPackageReference "ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/spotify/ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 5.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		11E5CA297F250A0D77BEF7FC /* SpotifyiOS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AD4D83BEA7E42A50721B319A /* XCRemoteSwiftPackageReference "ios-sdk" */;
+			productName = SpotifyiOS;
+		};
+		2E42DAB1799046F55DB90D3B /* HeadPlaySimulation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HeadPlaySimulation;
+		};
+		4E0B9F12AE9066B329EF1A60 /* HeadPlayCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HeadPlayCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2E41051761BA5606E5755C22 /* Project object */;
+}
