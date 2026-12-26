@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+Packages/*/.swiftpm/
+
+# Personal signing and Spotify settings
+Config/Local.xcconfig
