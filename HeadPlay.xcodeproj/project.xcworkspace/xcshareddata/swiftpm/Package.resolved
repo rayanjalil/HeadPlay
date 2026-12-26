@@ -1,0 +1,15 @@
+{
+  "originHash" : "440cb44723026f87f135428c929a3dc98d6560ca43d018f4b43405d4b26d844d",
+  "pins" : [
+    {
+      "identity" : "ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/spotify/ios-sdk",
+      "state" : {
+        "revision" : "0b3e54771738ad5e64f22c8e5e19ca76d6becc6c",
+        "version" : "5.0.1"
+      }
+    }
+  ],
+  "version" : 3
+}
